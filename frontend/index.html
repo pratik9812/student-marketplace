@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Student Marketplace</h1>
+    <nav>
+      <button type="button" id="home-btn">Home</button>
+      <button type="button" id="login-btn">Login</button>
+      <button type="button" id="register-btn">Register</button>
+      <button type="button" id="dashboard-btn" style="display:none;">Dashboard</button>
+      <button type="button" id="logout-btn" style="display:none;">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="auth-section">
+      <div id="login-form" style="display:none;">
+        <h2>Login</h2>
+        <input type="email" id="login-email" placeholder="Email">
+        <input type="password" id="login-password" placeholder="Password">
+        <button type="button" id="login-submit">Login</button>
+      </div>
+      <div id="register-form" style="display:none;">
+        <h2>Register</h2>
+        <input type="text" id="register-name" placeholder="Name">
+        <input type="email" id="register-email" placeholder="Email">
+        <input type="tel" id="register-phone" placeholder="Phone (for WhatsApp)">
+        <input type="password" id="register-password" placeholder="Password">
+        <button type="button" id="register-submit">Register</button>
+      </div>
+    </div>
+
+    <div id="products-section">
+      <div id="search-filter">
+        <input type="text" id="search-input" placeholder="Search products...">
+        <select id="category-filter">
+          <option value="">All Categories</option>
+          <option value="Books">Books</option>
+          <option value="Notes">Notes</option>
+          <option value="Lab Materials">Lab Materials</option>
+        </select>
+        <button type="button" id="search-btn">Search</button>
+      </div>
+
+      <div id="add-product-form" style="display:none;">
+        <h2>Add Product</h2>
+        <input type="text" id="product-title" placeholder="Title">
+        <textarea id="product-description" placeholder="Description"></textarea>
+        <input type="number" id="product-price" placeholder="Price" step="0.01">
+        <select id="product-category">
+          <option value="Books">Books</option>
+          <option value="Notes">Notes</option>
+          <option value="Lab Materials">Lab Materials</option>
+        </select>
+        <input type="file" id="product-image" accept="image/*">
+        <button type="button" id="add-product-btn">Add Product</button>
+      </div>
+
+      <div id="products-list"></div>
+    </div>
+
+    <div id="dashboard-section" style="display:none;">
+      <h2>My Products</h2>
+      <div id="my-products-list"></div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
